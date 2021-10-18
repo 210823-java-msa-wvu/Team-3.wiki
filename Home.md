@@ -1,6 +1,6 @@
 Team 3 Week 9
 
-**Monday
+##Monday
 Anthony Vu: 
 Yesterday - studied. Today - quiz.  Roadblocks - trying to understand Angular/Spring project structure
 
